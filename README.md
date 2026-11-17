@@ -25,42 +25,22 @@ Chaque chiffre est réel et daté. Le portfolio les raconte en volume, un univer
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://soraa.club"><img src="assets/univers-1.jpg" alt="L'univers de soraa.club dans le portfolio : un papillon chrome devant un soleil rouge."></a>
-<br><br>
-<b>soraa.club</b><br>
-Site, billetterie et coulisses d'un club créatif réservé aux filles à Toulouse, construits sur l'identité visuelle de sa fondatrice. En un mois, 557 inscriptions confirmées, dont 54 devenues clientes par le mailing. Paiement réel par Stripe depuis le 18 septembre 2026.
-<br><br>
-<a href="https://soraa.club">soraa.club</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://antton-brunel.com/projets/toulbarz"><img src="assets/univers-2.jpg" alt="L'univers de Toul'Barz dans le portfolio : le monogramme de l'association en volume, sur un socle."></a>
-<br><br>
-<b>Toul'Barz</b><br>
-La plateforme d'une association de street workout toulousaine : événements, adhésions, réservation des séances et envois automatisés. Le bureau la pilote depuis Claude ou ChatGPT, 39 outils en langage naturel au 15 novembre 2026.
-<br><br>
-<a href="https://antton-brunel.com/projets/toulbarz">La page du projet</a> · <a href="https://admin.toulbarz.fr">admin.toulbarz.fr</a>
-</td>
+<td width="50%"><a href="https://soraa.club"><img src="assets/univers-1.jpg" alt="L'univers de soraa.club dans le portfolio : un papillon chrome devant un soleil rouge."></a></td>
+<td width="50%"><a href="https://antton-brunel.com/projets/toulbarz"><img src="assets/univers-2.jpg" alt="L'univers de Toul'Barz dans le portfolio : le monogramme de l'association en volume, sur un socle."></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://app.toulbarz.fr"><img src="assets/univers-3.jpg" alt="L'univers des applications mobiles dans le portfolio : un téléphone qui affiche les ateliers du club Soraa."></a>
-<br><br>
-<b>Applications mobiles</b><br>
-Trois applications pensées pour le téléphone : celle des membres du club Soraa, celle de Toul'Barz sur l'App Store et le Play Store, et Equarior, un jeu de plateau et son conte.
-<br><br>
-<a href="https://app.toulbarz.fr">app.toulbarz.fr</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://antton-brunel.com/projets/vocalflow"><img src="assets/univers-4.jpg" alt="L'univers des outils dans le portfolio : un téléphone à cadran et un clavier, sous une lumière ambre."></a>
-<br><br>
-<b>Outils</b><br>
-Vocal Flow, une voix qui décroche le téléphone des entreprises et prend le rendez-vous pendant l'appel. VoixFlash, une dictée 100 % locale : 187 676 mots transcrits au 15 novembre 2026, rien ne quitte le Mac. mes-mcp, 68 outils appelés en langage naturel.
-<br><br>
-<a href="https://antton-brunel.com/projets/vocalflow">Vocal Flow</a> · <a href="https://antton-brunel.com/projets/voixflash">VoixFlash</a> · <a href="https://antton-brunel.com/projets/mesmcp">mes-mcp</a>
-</td>
+<td width="50%"><a href="https://app.toulbarz.fr"><img src="assets/univers-3.jpg" alt="L'univers des applications mobiles dans le portfolio : un téléphone qui affiche les ateliers du club Soraa."></a></td>
+<td width="50%"><a href="https://antton-brunel.com/projets/vocalflow"><img src="assets/univers-4.jpg" alt="L'univers des outils dans le portfolio : un téléphone à cadran et un clavier, sous une lumière ambre."></a></td>
 </tr>
 </table>
+
+**[soraa.club](https://soraa.club)**. Site, billetterie et coulisses d'un club créatif réservé aux filles à Toulouse, construits sur l'identité visuelle de sa fondatrice. En un mois, 557 inscriptions confirmées, dont 54 devenues clientes par le mailing. Paiement réel par Stripe depuis le 18 septembre 2026.
+
+**[Toul'Barz](https://antton-brunel.com/projets/toulbarz)**. La plateforme d'une association de street workout toulousaine : événements, adhésions, réservation des séances et envois automatisés. Le bureau la pilote depuis Claude ou ChatGPT, 39 outils en langage naturel au 15 novembre 2026. À voir : [admin.toulbarz.fr](https://admin.toulbarz.fr).
+
+**[Applications mobiles](https://app.toulbarz.fr)**. Trois applications pensées pour le téléphone : celle des membres du club Soraa, celle de Toul'Barz sur l'App Store et le Play Store, et Equarior, un jeu de plateau et son conte.
+
+**Outils**. [Vocal Flow](https://antton-brunel.com/projets/vocalflow), une voix qui décroche le téléphone des entreprises et prend le rendez-vous pendant l'appel. [VoixFlash](https://antton-brunel.com/projets/voixflash), une dictée 100 % locale : 187 676 mots transcrits au 15 novembre 2026, rien ne quitte le Mac. [mes-mcp](https://antton-brunel.com/projets/mesmcp), 68 outils appelés en langage naturel.
 
 ## Pour qui
 
