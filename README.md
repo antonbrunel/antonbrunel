@@ -1,10 +1,10 @@
-<a href="https://antton-brunel.com/v10/"><img src="assets/couverture.jpg" width="100%" alt="La couverture du portfolio : « Je donne vie à ton projet grâce au code. » écrit en cubes sur un écran sombre, signé Anton Brunel."></a>
+<a href="https://antton-brunel.com/"><img src="assets/couverture.jpg" width="100%" alt="La couverture du portfolio : « Je donne vie à ton projet grâce au code. » écrit en cubes sur un écran sombre, signé Anton Brunel."></a>
 
 # Anton Brunel
 
 **Je donne vie à ton projet grâce au code.** Applications et sites construits en solo, de bout en bout, en production aujourd'hui.
 
-Projets créatifs, culturels et engagés · Toulouse · [antton-brunel.com](https://antton-brunel.com/v10/)
+Projets créatifs, culturels et engagés · Toulouse · [antton-brunel.com](https://antton-brunel.com/)
 
 ## Ce que je construis
 
@@ -62,6 +62,6 @@ Le code des projets vit dans des dépôts privés : il est en service chez les p
 
 Écris-moi ton idée en quelques mots. Je lis chaque message en personne. Si elle est dans mes cordes, je la construis avec toi, jusqu'à la mise en production.
 
-[anton@antton-brunel.com](mailto:anton@antton-brunel.com) · [antton-brunel.com](https://antton-brunel.com/v10/contact)
+[anton@antton-brunel.com](mailto:anton@antton-brunel.com) · [antton-brunel.com](https://antton-brunel.com/contact)
 
-In English: [antton-brunel.com/en/v10](https://antton-brunel.com/en/v10/).
+In English: [antton-brunel.com/en](https://antton-brunel.com/en/).
