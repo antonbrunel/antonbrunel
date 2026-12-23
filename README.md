@@ -1,8 +1,8 @@
-<a href="https://antton-brunel.com/"><img src="assets/couverture.jpg" width="100%" alt="La couverture du portfolio : « Je donne vie à ton projet grâce au code. » écrit en cubes sur un écran sombre, signé Anton Brunel."></a>
+<a href="https://antton-brunel.com/"><img src="assets/couverture.jpg" width="100%" alt="L'accueil du portfolio : une vieille télé allumée dans un décor de béton et de lierre, à l'écran « Je fais vivre ton univers. »"></a>
 
 # Anton Brunel
 
-**Je donne vie à ton projet grâce au code.** Applications et sites construits en solo, de bout en bout, en production aujourd'hui.
+**Je fais vivre ton univers.** Applications et sites construits en solo, de bout en bout, en production aujourd'hui.
 
 Projets créatifs, culturels et engagés · Toulouse · [antton-brunel.com](https://antton-brunel.com/)
 
@@ -29,14 +29,19 @@ Chaque chiffre est réel et daté. Le portfolio les raconte en volume, un univer
 <td width="50%"><a href="https://antton-brunel.com/projets/toulbarz"><img src="assets/univers-2.jpg" alt="L'univers de Toul'Barz dans le portfolio : le monogramme de l'association en volume, sur un socle."></a></td>
 </tr>
 <tr>
+<td width="50%"><a href="https://socialwalk.fr"><img src="assets/univers-socialwalk.jpg" alt="L'univers de Social Walk dans le portfolio : une foule de pastilles vertes qui avance sur du feutre."></a></td>
 <td width="50%"><a href="https://app.toulbarz.fr"><img src="assets/univers-3.jpg" alt="L'univers des applications mobiles dans le portfolio : un téléphone qui affiche les ateliers du club Soraa."></a></td>
-<td width="50%"><a href="https://antton-brunel.com/projets/vocalflow"><img src="assets/univers-4.jpg" alt="L'univers des outils dans le portfolio : un téléphone à cadran et un clavier, sous une lumière ambre."></a></td>
+</tr>
+<tr>
+<td colspan="2" align="center"><a href="https://antton-brunel.com/projets/vocalflow"><img width="50%" src="assets/univers-4.jpg" alt="L'univers des outils dans le portfolio : un téléphone à cadran et un clavier, sous une lumière ambre."></a></td>
 </tr>
 </table>
 
 **[soraa.club](https://soraa.club)**. Site, billetterie et coulisses d'un club créatif réservé aux filles à Toulouse, construits sur l'identité visuelle de sa fondatrice. En un mois, 557 inscriptions confirmées, dont 54 devenues clientes par le mailing. Paiement réel par Stripe depuis le 18 septembre 2026.
 
 **[Toul'Barz](https://antton-brunel.com/projets/toulbarz)**. La plateforme d'une association de street workout toulousaine : événements, adhésions, réservation des séances et envois automatisés. Le bureau la pilote depuis Claude ou ChatGPT, 39 outils en langage naturel au 15 novembre 2026. À voir : [admin.toulbarz.fr](https://admin.toulbarz.fr).
+
+**[Social Walk](https://socialwalk.fr)**. La plateforme d'un mouvement de marches gratuites d'une heure pour rencontrer des inconnu·es, lancées à Toulouse par Angelo Rachou. Identité, site, carte, inscriptions et organisation. Quinze jours après la mise en ligne, début décembre 2026 : des marches dans 7 villes et 2 pays.
 
 **[Applications mobiles](https://app.toulbarz.fr)**. Trois applications pensées pour le téléphone : celle des membres du club Soraa, celle de Toul'Barz sur l'App Store et le Play Store, et Equarior, un jeu de plateau et son conte.
 
