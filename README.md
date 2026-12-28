@@ -31,7 +31,7 @@ Une case par semaine de travail, du premier au dernier commit. L'essentiel du co
 
 - **Equarior** · oct. à nov. 2026<br>Un jeu de stratégie qu'on apprend en jouant, face à des adversaires qui ont leur caractère.
 
-- **[RODR](https://rodr-origin.com)** · oct. 2026<br>De quoi suivre ses appels et ses mails, pour lancer un support d'entretien.
+- **RODR** · oct. 2026<br>De quoi suivre ses appels et ses mails, pour lancer un support d'entretien.
 
 - **[meloukay.com](https://meloukay.com)** · depuis oct. 2026<br>Le site d'une prof de danse, pour retrouver ses élèves ailleurs que sur Instagram.
 
