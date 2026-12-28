@@ -35,7 +35,7 @@ Une case par semaine de travail, du premier au dernier commit. L'essentiel du co
 
 - **[meloukay.com](https://meloukay.com)** · depuis oct. 2026<br>Le site d'une prof de danse, pour retrouver ses élèves ailleurs que sur Instagram.
 
-- **[soraa.club](https://soraa.club)** · depuis sept. 2026<br>Un club créatif réservé aux filles : site, billetterie, application, et une stratégie de lancement.
+- **[soraa.club](https://soraa.club)** · depuis sept. 2026<br>Un club créatif pour les femmes et minorités de genre : site, billetterie, application, et une stratégie de lancement.
 
 - **Studio 9** · août à sept. 2026<br>Un coup de main à l'accueil d'un studio de danse, pour s'y retrouver dans ses groupes WhatsApp.
 
