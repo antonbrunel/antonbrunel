@@ -59,7 +59,7 @@ Une case par semaine de travail, du premier au dernier commit. L'essentiel du co
 
 - **[antton-brunel.com](https://antton-brunel.com)** · depuis mars 2026<br>Mon portfolio, un univers à traverser.
 
-- **[Step Up Factory](https://bilan.stepupfactory.fr)** · juil. 2025 à oct. 2026<br>Les rendez-vous d'un coach, du premier contact au suivi, sans relance à la main.
+- **Step Up Factory** · juil. 2025 à oct. 2026<br>Les rendez-vous d'un coach, du premier contact au suivi, sans relance à la main.
 <!-- /projets -->
 
 ## Une demande ?
